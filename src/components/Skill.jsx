@@ -1,93 +1,28 @@
-import { frontend, backend, tools } from "../index";
-
 function Skill() {
+    const expertise = [
+        ["Frontend Development", "React.js, JavaScript, HTML5, CSS3, Bootstrap, Vite", "I build responsive interfaces, reusable components, forms, navigation, and accessible user interactions."],
+        ["Backend Development", "Node.js, Express.js, REST API development", "I implement application routes and server-side workflows that support authentication, CRUD operations, and data exchange."],
+        ["Database Management", "PostgreSQL, relational database design, SQL queries", "I structure related application data, write queries, and connect database records to React or server-rendered interfaces."],
+        ["Development Tools and Workflow", "Git, GitHub, VS Code, Postman", "I use version control and API tools to organize changes, test endpoints, and debug application behavior."],
+        ["Deployment and Hosting", "Vercel, Render", "I prepare frontend and full-stack projects for deployment and work through environment and build configuration."]
+    ];
+
     return (
-        <section id="skill">
-            <div className="page-pill">
-                <span>Technologies</span>
+        <section id="skill" className="section-shell expertise-section">
+            <div className="section-heading">
+                <p className="section-label">Technical expertise</p>
+                <h2>Capabilities across the application stack</h2>
+                <p>The technologies I use to design interfaces, build APIs, and work with application data.</p>
             </div>
-
-            <h2 className="heading"> My Tech <span id="skill-span">Skills</span> & Tools </h2>
-
-            <div className="skill-text">
-                <p> With extensive knowledge in modern technologies, i transform ideas into functional and interactive applications focused on users satisfaction. </p>
+            <div className="expertise-grid">
+                {expertise.map(([title, technologies, description]) => (
+                    <article className="expertise-card" key={title}>
+                        <h3>{title}</h3>
+                        <p className="expertise-tech">{technologies}</p>
+                        <p>{description}</p>
+                    </article>
+                ))}
             </div>
-
-            
-            <div className="main-con">
-                <div className="sub-con">
-                    <div className="frontend">
-                        <h3>Frontend</h3>
-
-                        <div className="frontend-tech">
-                            {frontend.map((item) => (
-                                <div className="sk"  key={item.id}>
-                                    <img src={item.img} alt={item.name + " logo"} loading="lazy" />
-                                    <div className="skill-name"> 
-                                        <div className="tech-name-con">
-                                            <p className="tech-name"> {item.name} </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                        
-                    </div>
-
-                    <div className="backend">
-                        <h3>Backend</h3>
-
-                        <div className="backend-tech">
-                            {backend.map((item) => (
-                                <div className="sk" key={item.id}>
-                                    <img src={item.img} alt={item.name + " logo"} loading="lazy" />
-                                    <div className="skill-name"> 
-                                        <div className="tech-name-con">
-                                            <p className="tech-name"> {item.name} </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-
-                    <div className="tools">
-                        <h3>Tools</h3>
-
-                        <div className="tools-tech">
-                            {tools.map((item) => (
-                                <div className="sk" key={item.id}>
-                                    <img src={item.img} alt={item.name + " logo"} loading="lazy" />
-                                    <div className="skill-name"> 
-                                        <div className="tech-name-con">
-                                            <p className="tech-name"> {item.name} </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </div>
-
-                <div className="soft-skills">
-                    <h3>Soft Skills</h3>
-                    <p>
-                        Aside technical skills, i possess soft skills which includes;
-                    </p>
-
-                    <br />
-
-                    <ul>
-                        <li>Good Communication </li>
-                        <li>Teamwork</li>
-                        <li>Problem Solving</li>
-                        <li>Time Management</li>
-                        <li>Goal-oriented</li>
-                    </ul>
-                </div>
-            </div>
-
-            
         </section>
     )
 }

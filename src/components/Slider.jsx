@@ -1,45 +1,33 @@
-// components/Slider.jsx
-
 import "../../src/slider.css";
-
 const techStack = [
-    "/images/slider/Git-Logo-Vector.jpg",
-    "/images/tech/react.png",
-    "/images/slider/openai.jpg",
-    "/images/slider/claude.png",
-    "/images/slider/vercel.jpg",
-    "/images/slider/node.png",
-    "/images/svgs/postman.svg",
-    "/images/svgs/vs-code.svg",
-    "/images/slider/npm.jpg",
-    "/images/svgs/github-icon.svg",
-    "/images/tech/postgresql.png",
-    "/images/slider/copilot.jpg"
+    ["React.js", "/images/tech/react.png"],
+    ["JavaScript", "/images/tech/javascript.png"],
+    ["Node.js", "/images/slider/node.png"],
+    ["Express.js", "/images/tech/express.png"],
+    ["PostgreSQL", "/images/tech/postgresql.png"],
+    ["Git", "/images/slider/Git-Logo-Vector.jpg"],
+    ["GitHub", "/images/svgs/github-icon.svg"],
+    ["VS Code", "/images/svgs/vs-code.svg"],
+    ["Postman", "/images/svgs/postman.svg"],
+    ["Vercel", "/images/slider/vercel.jpg"],
+    ["GitHub Copilot", "/images/slider/copilot.jpg"]
 ];
 
 function Slider() {
     return (
-        <div id="slider-main" className="slider-section">
-            <h1 className="slider-title">I work with Modern Technologies and Platforms</h1>
-
-            <div className="slider">
+        <section id="slider-main" className="slider-section" aria-label="Technology and tools">
+            <p className="slider-title">Technology and tools</p>
+            <div className="slider" aria-label="Technology logos">
                 <div className="slide-track">
-                    {/* Original set */}
                     {techStack.map((logo, index) => (
-                        <div className="tech-slide" key={`original-${index}`}>
-                            <img src={logo} alt="tech logo" />
-                        </div>
+                        <div className="tech-slide" key={`original-${index}`}><img src={logo[1]} alt="" /><span>{logo[0]}</span></div>
                     ))}
-
-                    {/* Duplicate set (important for seamless loop) */}
                     {techStack.map((logo, index) => (
-                        <div className="tech-slide" key={`duplicate-${index}`}>
-                            <img src={logo} alt="tech logo" />
-                        </div>
+                        <div className="tech-slide" key={`duplicate-${index}`} aria-hidden="true"><img src={logo[1]} alt="" /><span>{logo[0]}</span></div>
                     ))}
                 </div>
             </div>
-        </div>
+        </section>
     );
 }
 

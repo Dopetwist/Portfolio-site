@@ -1,6 +1,6 @@
 import { HashLink } from "react-router-hash-link";
 
-function Footer({ lightTheme, setLightTheme }) {
+function Footer({ lightTheme }) {
     const currentYear = new Date().getFullYear();
 
     return (
@@ -16,9 +16,7 @@ function Footer({ lightTheme, setLightTheme }) {
                         </div>
 
                         <div className="footer-descrip">
-                            <p>
-                                A passionate software developer dedicated to crafting seamless and engaging digital experiences.
-                            </p>
+                            <p>Full-stack software developer building responsive interfaces and database-driven web applications.</p>
                         </div>
                     </div>
                 </div>
@@ -26,24 +24,12 @@ function Footer({ lightTheme, setLightTheme }) {
                 <div className="footer-services">
                     <h2>Services</h2>
                     <ul>
-                        <li>
-                            Backend Development
-                        </li>
-                        <li>
-                            Website Maintenance & Support
-                        </li>
-                        <li>
-                            Frontend Development
-                        </li>
-                        <li>
-                            API Integrations
-                        </li>
-                        <li>
-                            Database Optimization
-                        </li>
-                        <li>
-                            Graphic Design
-                        </li>
+                        <li>Full-Stack Web Application Development</li>
+                        <li>Frontend Development</li>
+                        <li>Backend API Development</li>
+                        <li>Database Design and Integration</li>
+                        <li>Website Development and Maintenance</li>
+                        <li>Web Application Troubleshooting</li>
                     </ul>
                 </div>
 
@@ -75,25 +61,25 @@ function Footer({ lightTheme, setLightTheme }) {
                     <p className="copyright"> &copy; {currentYear}, Jonathan Afugwobi. All rights reserved. </p>
 
                     <div className="socials">
-                        <a href="https://www.linkedin.com/in/jonathan-afugwobi-b960a0264" className="linkedin" target="blank"> 
+                        <a href="https://www.linkedin.com/in/jonathan-afugwobi-b960a0264" className="linkedin" target="_blank" rel="noopener noreferrer">
                             <div className="social-con">
                                 <img src="/images/socials/linkedin.png" alt="LinkedIn Image" />
                             </div>
                         </a>
                     
-                        <a href="https://github.com/Dopetwist" className="github" target="blank"> 
+                        <a href="https://github.com/Dopetwist" className="github" target="_blank" rel="noopener noreferrer">
                             <div className="social-con">
                                 <img src="/images/socials/github.jpg" alt="GitHub Image" />
                             </div>
                         </a>
 
-                        <a href="https://www.instagram.com/dopetwist001" className="instagram" target="blank"> 
+                        <a href="https://www.instagram.com/dopetwist001" className="instagram" target="_blank" rel="noopener noreferrer">
                             <div className="social-con">
                                 <img src="/images/socials/instagram.jpeg" alt="Instagram Image" />
                             </div>
                         </a>
 
-                        <a href="https://x.com/dopetwist001" className="X" target="blank"> 
+                        <a href="https://x.com/dopetwist001" className="X" target="_blank" rel="noopener noreferrer">
                             <div className="social-con">
                                 <img src="/images/socials/X.jpg" alt="X Image" />
                             </div>

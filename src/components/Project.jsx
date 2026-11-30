@@ -1,43 +1,39 @@
+import { useState } from "react";
 import Card from "./Card";
+import ProjectModal from "./ProjectModal";
 import { projects } from "../index";
-import Icons from "./Icons";
-
-function displayCard(item) {
-    return (
-        <Card
-            key={item.id}
-            title={item.title}
-            descrp={item.description}
-            image={item.img}
-            link={item.github}
-            tech={item.tech}
-            live={item.live}
-        />
-    )
-}
 
 function Project() {
+    const [selectedProject, setSelectedProject] = useState(null);
+    const featuredProjects = projects.filter((project) => project.featured);
+    const secondaryProjects = projects.filter((project) => !project.featured);
+
     return (
-        <section id="project"> 
-            <div className="page-pill">
-                <span>My Work</span>
+        <section id="project" className="section-shell">
+            <div className="section-heading">
+                <p className="section-label">Selected work</p>
+                <h2>Featured projects</h2>
+                <p>Full-stack applications and websites built around practical user needs.</p>
             </div>
-            
-            <h2 className="heading" id="portfolio"><Icons.CodeXml size={40} id="code-icon" />  Featured Projects </h2>
+            <div className="featured-project-grid">
+                {featuredProjects.map((project) => (
+                    <Card key={project.id} project={project} onOpen={setSelectedProject} />
+                ))}
+            </div>
 
-            <p className="explore"> Explore my previous projects built with modern technologies! </p>
-
-            <div className="project-container">
-                <div className="project-box">
-                    {projects.map(displayCard)}
+            <div className="secondary-projects">
+                <h3>Other projects</h3>
+                <div className="secondary-project-grid">
+                    {secondaryProjects.map((project) => (
+                        <Card key={project.id} project={project} onOpen={setSelectedProject} />
+                    ))}
                 </div>
             </div>
 
-            <div className="more-projects">
-                <a href="https://github.com/Dopetwist" id="view" target="blank"> 
-                    <p> View more on GitHub <Icons.ArrowRight id="arrow-right"/> </p> 
-                </a>
-            </div>
+            <a href="https://github.com/Dopetwist" target="_blank" rel="noopener noreferrer" className="text-link">
+                View more on GitHub
+            </a>
+            {selectedProject && <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />}
         </section>
     )
 }
