@@ -39,6 +39,11 @@
 @keyframes technology-scroll {
   to { transform: translateX(calc(-50% - 1.75rem)); }
 }
+
+@media (max-width: 480px) {
+  .slide-track { gap: 1.5rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .slide-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; padding: 0 5%; }
   .tech-slide[aria-hidden="true"] { display: none; }
