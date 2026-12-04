@@ -48,15 +48,19 @@ function App() {
         lightTheme={lightTheme} 
         setLightTheme={setLightTheme} 
       />
-      <Home />
-      <Slider />
-      <About />
-      <Skill />
-      <Project />
-      <Experience />
-      <Approach />
-      <WhatIBring />
-      <Contact />
+
+      <main className="main-content">
+        <Home />
+        <Slider />
+        <About />
+        <Skill />
+        <Project />
+        <Experience />
+        <Approach />
+        <WhatIBring />
+        <Contact />
+      </main>
+      
       <Footer 
         lightTheme={lightTheme} 
         setLightTheme={setLightTheme}
