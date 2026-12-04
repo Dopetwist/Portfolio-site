@@ -3,10 +3,10 @@ function Home() {
         <section id="home" className="hero section-shell">
             <div className="hero-content">
                 <p className="hero-eyebrow">Jonathan Afugwobi</p>
-                <h1>Building practical web applications and digital experiences that solve real-world problems.</h1>
+                <h1>I build web applications that turn complex workflows into clear, usable experiences.</h1>
                 <p className="hero-role">Full-Stack Software Developer</p>
                 <p className="hero-summary">
-                    I build responsive frontend interfaces and database-driven applications with React, Node.js, Express, and PostgreSQL.
+                    I develop responsive web interfaces, REST APIs, and database-driven applications using React, Node.js, Express, and PostgreSQL. From authentication and data management to deployment, I enjoy building practical solutions that make everyday tasks easier and digital experiences more intuitive.
                 </p>
                 <div className="hero-actions">
                     <a className="button button-primary" href="#project">Explore My Work</a>

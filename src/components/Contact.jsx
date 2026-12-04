@@ -47,15 +47,17 @@ function Contact() {
     return (
         <section id="contact" className="section-shell contact-section">
             <div className="section-heading">
-                <p className="section-label">Contact</p>
-                <h2>Let's work together</h2>
-                <p>I am open to relevant software development opportunities and suitable freelance projects.</p>
+                <p className="section-label">Get in Touch</p>
+                <h2>Have a project or opportunity in mind?</h2>
+                <p> Whether you're looking for a developer to contribute to your team, need a web application built, or simply want to discuss an idea, I'd be glad to hear from you.
+                  <br />  I'm open to relevant junior software development opportunities, remote collaborations, and freelance projects.
+                </p>
             </div>
 
             <div className="gen-con">
                 <div className="form">
                     <h2> Send me a Message </h2>
-                    <p className="respond"> I respond as soon as possible. </p>
+                    <p className="respond"> Tell me a little about your project or opportunity. I'll get back to you as soon as I can. </p>
 
                     <form onSubmit={handleSubmit}>
                         <label htmlFor="name">Name <span className="asterix">*</span></label>
@@ -76,8 +78,8 @@ function Contact() {
                 </div>
 
                 <div className="info">
-                    <h2> Contact Information </h2>
-                    <p className="reach"> You could reach me through these channels </p>
+                    <h2> Let's connect </h2>
+                    <p className="reach"> You can also reach me directly through email or connect with me on the platforms below. </p>
 
                     <div className="contact-details">
                         <div className="email">
@@ -114,7 +116,7 @@ function Contact() {
                         <div className="address">
                             <p className="p-icon"><Icons.MapPin size={22} className="detail-icon" />  Address: </p>
                             <p className="p-color"> Abuja, Nigeria. </p>
-                            <p className="p-color available"> Available to work remotely worldwide. </p>
+                            <p className="p-color available"> Open to remote opportunities and selected freelance projects. </p>
                         </div>
                     </div>
                 </div>

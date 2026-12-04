@@ -16,7 +16,7 @@ function Footer({ lightTheme }) {
                         </div>
 
                         <div className="footer-descrip">
-                            <p>Full-stack software developer building responsive interfaces and database-driven web applications.</p>
+                            <p>I build practical web applications and digital experiences using modern frontend technologies, backend services, and relational databases. Focused on creating useful software, solving problems, and continuously improving my engineering skills.</p>
                         </div>
                     </div>
                 </div>

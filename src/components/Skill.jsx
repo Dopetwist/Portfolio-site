@@ -11,7 +11,7 @@ function Skill() {
         <section id="skill" className="section-shell expertise-section">
             <div className="section-heading">
                 <p className="section-label">Technical expertise</p>
-                <h2>Capabilities across the application stack</h2>
+                <h2>Capabilities across the application stack.</h2>
                 <p>The technologies I use to design interfaces, build APIs, and work with application data.</p>
             </div>
             <div className="expertise-grid">
