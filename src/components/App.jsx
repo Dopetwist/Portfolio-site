@@ -10,6 +10,7 @@ import BackToTop from "./BackToTop";
 import Slider from "./Slider.jsx";
 import Experience from "./Experience.jsx";
 import Approach from "./Approach.jsx";
+import WhatIBring from "./WhatIBring.jsx";
 
 
 function App() {
@@ -54,6 +55,7 @@ function App() {
       <Project />
       <Experience />
       <Approach />
+      <WhatIBring />
       <Contact />
       <Footer 
         lightTheme={lightTheme} 
