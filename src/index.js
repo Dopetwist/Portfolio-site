@@ -7,7 +7,7 @@ const projects = [
         description: "A landlord-focused property management application that brings property records, tenant information, tenancy documents, and rent tracking into one organized dashboard.",
         img: "/images/projects/tentraq.png",
         github: "https://github.com/Dopetwist/TenTraq.git",
-        tech: ["React.js", "Node.js", "JavaScript", "Express.js", "Supabase"],
+        tech: ["React.js", "Node.js", "JavaScript", "Cloudinary", "Express.js", "PostgreSQL"],
         live: "https://tentraq.top",
         featured: true,
         caseStudy: {
@@ -40,7 +40,7 @@ const projects = [
             role: "I worked on the React frontend and supporting Express backend, including page structure, responsive layouts, enquiry flows, and content presentation.",
             solution: "The site uses reusable React components and a multi-page layout to organize services, projects, products, quote requests, and contact information. Supporting Express routes handle submitted enquiries and related server operations.",
             features: ["Service and project presentation", "Reusable React layouts", "Quote request experience", "Contact and enquiry forms", "Responsive navigation and pages"],
-            stack: ["React.js", "React Router", "JavaScript", "CSS", "Node.js", "Express.js"],
+            stack: ["React.js", "Express.js", "JavaScript", "CSS", "Node.js", "Context API", "Vite"],
             decisions: "I implemented a component-based interface that keeps repeated page elements consistent, while responsive layouts ensure service and project information remains readable across devices.",
             challenges: "A key challenge was organizing a range of business content without making the site difficult to scan. Content was divided into clear service, project, quote, and contact sections.",
             outcome: "The project provides a professional digital showroom for the business and a clear path for customers to explore services and request work."
@@ -53,7 +53,7 @@ const projects = [
         description: "A full-stack reading and note-taking application that helps users organize books, write summaries, save personal notes, manage ratings, and maintain their reading profiles.",
         img: "/images/projects/bookhive.png",
         github: "https://github.com/Dopetwist/BookHive.git",
-        tech: ["Node.js", "Express.js", "PostgreSQL", "EJS", "Passport.js"],
+        tech: ["Node.js", "Express.js", "PostgreSQL", "EJS", "JavaScript"],
         live: null,
         featured: true,
         caseStudy: {
@@ -63,7 +63,7 @@ const projects = [
             role: "I developed the application using Node.js, Express.js, EJS, and PostgreSQL. My contributions included backend routes, database operations, user authentication, book management workflows, profile functionality, and external API integration.",
             solution: "BookHive uses server-rendered EJS templates with an Express backend and PostgreSQL database. Passport.js manages authentication, while bcrypt handles password hashing. The Open Library API provides external book information, and the application includes functionality for managing personal book records and reading notes.",
             features: ["User registration and authentication.", "Secure password hashing with bcrypt.", "Book creation, editing, and deletion.", "Reading summaries, ratings, and personal notes.", "Reader profile management.", "Open Library API integration.", "Book cover information caching.", "Profile image uploads."],
-            stack: ["Node.js", "Express.js", "PostgreSQL", "EJS", "JavaScript", "Passport.js", "bcrypt", "Open Library API", "Cloudinary"],
+            stack: ["Node.js", "Express.js", "PostgreSQL", "Cloudinary", "EJS", "JavaScript", "Passport.js", "bcrypt", "Open Library API"],
             decisions: "I used server-rendered EJS templates to organize the application's data-driven pages and Express routes to handle application workflows. PostgreSQL manages related user, book, and note records. Parameterized database queries support data retrieval and modification, while authentication middleware protects user-specific functionality.",
             challenges: "Managing relationships between users, books, and notes required consistent database operations across different application routes. I addressed this through structured PostgreSQL queries, appropriate record relationships, and authenticated workflows. External book information also required handling variable API responses and organizing the retrieved data for use within the application.",
             outcome: "BookHive provides a centralized reading workspace and demonstrates my experience with server-side application development, authentication, relational database management, and third-party API integration."
@@ -99,7 +99,7 @@ const projects = [
         description: "A responsive beauty studio website featuring service discovery, product browsing, and a guided multi-step appointment booking experience.",
         img: "/images/projects/vip.png",
         github: "https://github.com/Dopetwist/VIP.git",
-        tech: ["React", "Context API", "JavaScript", "CSS"],
+        tech: ["React.js", "Context API", "JavaScript", "Vite"],
         live: "https://vip-beauty-studio.vercel.app",
         featured: true,
         caseStudy: {
@@ -109,7 +109,7 @@ const projects = [
             role: "I built the React interface and appointment flow, including service selection, date and time controls, customer fields, and confirmation presentation.",
             solution: "The interface uses a multi-step React workflow so customers can select a service, choose appointment preferences, enter their details, and review the resulting booking confirmation.",
             features: ["Beauty service browsing", "Multi-step appointment selection", "Date and time controls", "Customer information collection", "Booking confirmation", "Hair product cart interactions"],
-            stack: ["React.js", "React Context API", "JavaScript", "CSS"],
+            stack: ["React.js", "Vite", "Context API", "JavaScript", "CSS"],
             decisions: "I broke the booking process into clear steps to reduce cognitive load. Context state keeps shared client information available between booking views.",
             challenges: "The booking interface needed to remain clear across narrow screens. The implementation uses stacked controls and step-focused layouts rather than showing the entire process at once.",
             outcome: "The project demonstrates a complete frontend booking journey. It does not claim server-side appointment confirmation or payment processing beyond the implemented experience."
@@ -145,7 +145,7 @@ const projects = [
         description: "A lightweight QR code generator that converts URLs and phone numbers into scannable codes through a simple, responsive browser-based interface.",
         img: "/images/projects/kwikscan.png",
         github: "https://github.com/Dopetwist/KwikScan.git",
-        tech: ["React", "JavaScript", "CSS"],
+        tech: ["React.js", "JavaScript", "Vite", "CSS"],
         live: "https://kwik-scan.vercel.app",
         featured: false,
         caseStudy: {
