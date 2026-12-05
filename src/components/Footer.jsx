@@ -54,7 +54,7 @@ function Footer({ lightTheme }) {
 
             <div className="copyright-container">
                 <p className="footer-email">
-                    <span>Email:</span> jonathanafugwobi1@gmail.com
+                    <span>Email:</span> <a href="mailto:jonathanafugwobi1@gmail.com" className="p-color"> jonathanafugwobi1@gmail.com </a>
                 </p>
 
                 <div className="copyright-box">

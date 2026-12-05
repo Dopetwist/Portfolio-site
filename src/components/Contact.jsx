@@ -84,12 +84,12 @@ function Contact() {
                     <div className="contact-details">
                         <div className="email">
                             <p className="p-icon"><Icons.Mail size={22} className="detail-icon" />  Email: </p>
-                            <p className="p-color"> jonathanafugwobi1@gmail.com </p>
+                            <a href="mailto:jonathanafugwobi1@gmail.com" className="p-color"> jonathanafugwobi1@gmail.com </a>
                         </div>
 
                         <div className="phone">
                             <p className="p-icon"><Icons.Phone size={22} className="detail-icon" />  Phone: </p>
-                            <p className="p-color"> +234-906-969-2078 </p>
+                            <a href="tel:+2349069692078" className="p-color"> +234-906-969-2078 </a>
                         </div>
 
                         <div className="social-link">
