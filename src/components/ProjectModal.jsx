@@ -27,7 +27,7 @@ function ProjectModal({ project, onClose }) {
     const { caseStudy } = project;
     const sections = [
         ["Project Overview", caseStudy.overview],
-        ["The Problem or Need", caseStudy.problem],
+        ["The Problem", caseStudy.problem],
         ["Project Goals", caseStudy.goals],
         ["My Role and Contribution", caseStudy.role],
         ["The Solution", caseStudy.solution],
@@ -55,9 +55,15 @@ function ProjectModal({ project, onClose }) {
                 </div>
 
                 <div className="modal-content">
+                    <div className="project-preview">
+                        <figure>
+                            <img src={project.img} alt={`${project.title} project preview`} loading="lazy" />
+                        </figure>
+                    </div>
+
                     {sections.map(([title, content]) => (
-                        <section className="case-study-section" key={title} aria-labelledby={title.replace(/\W+/g, "-").toLower()}>
-                            <h3 id={title.replace(/\W+/g, "-").toLower()}>{title}</h3>
+                        <section className="case-study-section" key={title} aria-labelledby={title}>
+                            <h3 id={title}>{title}</h3>
                             {Array.isArray(content) ? (
                                 <ul>{content.map((item) => <li key={item}>{item}</li>)}</ul>
                             ) : (
