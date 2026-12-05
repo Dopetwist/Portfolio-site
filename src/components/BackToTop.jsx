@@ -32,6 +32,7 @@ function BackToTop() {
                 <button 
                 onClick={scrollTop}
                 id="back-to-top"
+                aria-label="Back to top"
                 >
                     <Icons.ArrowUp size={22} id="B2T" />
                 </button>

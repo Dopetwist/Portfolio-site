@@ -1,28 +1,36 @@
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 
-function Card(props) {
+function Card({ project, onOpen }) {
     return (
-        <div className="card">
-            <figure>
-                <img src={props.image} alt="Project Image" loading="lazy" />
+        <article className="project-card">
+            <figure className="project-card-image">
+                <img src={project.img} alt={`${project.title} project preview`} loading="lazy" />
             </figure>
-                
-            <div className="details">
-                <h2 className="title"> {props.title} </h2>
-                <p className="descrp"> {props.descrp} </p>
-                <div className="links">
-                    <a href={props.link} target="_blank" rel="noopener noreferrer" className="btn">
-                        View Code <img src="/images/svgs/github-small.svg" alt="Github Icon" />
-                    </a>
-                    {props.live && (
-                        <a href={props.live} target="_blank" rel="noopener noreferrer" className="btn link-btn">
-                            Live Demo <ExternalLink size={20} id="link-icon" />
+            <div className="project-card-content">
+                {project.featured && <p className="project-card-label">Featured project</p>}
+                <h3>{project.title}</h3>
+                {project.subtitle && <p className="project-subtitle">{project.subtitle}</p>}
+                <p className="project-description">{project.description}</p>
+                <ul className="project-tags" aria-label="Technologies used">
+                    {project.tech.map((technology) => <li key={technology}>{technology}</li>)}
+                </ul>
+                <div className="project-card-actions">
+                    <button type="button" className="button button-primary" onClick={() => onOpen(project)}>
+                        View Case Study
+                    </button>
+                    {project.live && (
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="icon-link" aria-label={`View ${project.title} live project`}>
+                            <ExternalLink size={18} />
+                        </a>
+                    )}
+                    {project.github && (
+                        <a href={project.github} target="_blank" rel="noopener noreferrer" className="icon-link" aria-label={`View ${project.title} source code`}>
+                            <Github size={18} />
                         </a>
                     )}
                 </div>
-                <p className="tech"> {props.tech} </p>
             </div>
-        </div>
+        </article>
     )
 }
 

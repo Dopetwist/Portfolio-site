@@ -4,71 +4,51 @@ import ThemeMode from "./ThemeMode";
 import Icons from "./Icons";
 
 function Nav({ lightTheme, setLightTheme }) {
-
     const [ isOpen, setIsOpen ] = useState(false);
+    const [activeSection, setActiveSection] = useState("home");
 
     useEffect(() => {
-        const nav = document.querySelector(".nav-links");
-        const navBar = document.querySelector(".navbar");
+        const sections = ["home", "about", "skill", "project", "experience", "approach", "contact"];
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) setActiveSection(entry.target.id);
+            });
+        }, { rootMargin: "-35% 0px -55%", threshold: 0 });
+        sections.forEach((id) => {
+            const section = document.getElementById(id);
+            if (section) observer.observe(section);
+        });
+        return () => observer.disconnect();
+    }, []);
 
-        const handleMousedown = (event) => {
+    useEffect(() => {
+        const handleEscape = (event) => {
+            if (event.key === "Escape") setIsOpen(false);
+        };
+        window.addEventListener("keydown", handleEscape);
+        return () => window.removeEventListener("keydown", handleEscape);
+    }, []);
 
-            // Close sidebar on outside click
-            if (!navBar.contains(event.target) && !nav.contains(event.target)) {
-                nav.classList.remove("show");
-                setIsOpen(false);
-            }
-
-        }
-
-        const removeX = () => {
-            setIsOpen(false)
-        }
-
-        window.addEventListener("scroll", removeX);
-
-        if (isOpen) {
-            nav.classList.add("toggle");
-            nav.classList.add("show");
-        } else {
-            nav.classList.remove("toggle");
-            nav.classList.remove("show");
-        }
-
-        window.addEventListener("mousedown", handleMousedown);
-
-        // Cleanup 
-        return () => { 
-            window.removeEventListener("mousedown", handleMousedown)
-            window.removeEventListener("scroll", removeX);
-        }
-    }, [isOpen]);
+    const links = [
+        ["home", "Home"], ["about", "About"], ["skill", "Skills"],
+        ["project", "Projects"], ["experience", "Experience"], ["contact", "Contact"]
+    ];
 
     return (
         <nav className="navbar">
-            <div className="nav-links" id="navlink-box">
-                {isOpen && (
-                    <a href="#home" className="name">
-                        <figure>
-                            <img src={lightTheme ? "/JA-Logo2.png" : "/JA-Logo.png"} alt="Jonathan's Logo" />
-                        </figure>
-                        <h2> Jonathan Afugwobi </h2>
-                    </a>
-                )}
-
-                <HashLink smooth to="/#home" className="home-nav"> Home </HashLink>
-                <HashLink smooth to="/#about"> About </HashLink>
-                <HashLink smooth to="/#project"> Projects </HashLink>
-                <HashLink smooth to="/#skill"> Skills </HashLink>
-                <HashLink smooth to="/#contact"> Contact </HashLink>
-
-                {isOpen && (
-                    <HashLink smooth to="/#contact" id="hire-link">
-                        <button type="button" id="hire-btn">
-                            Hire Me
-                        </button>
+            <div className={`nav-links ${isOpen ? "show" : ""}`} id="navlink-box">
+                {links.map(([id, label]) => (
+                    <HashLink
+                        smooth
+                        to={`/#${id}`}
+                        key={id}
+                        className={activeSection === id ? "active" : ""}
+                        aria-current={activeSection === id ? "page" : undefined}
+                        onClick={() => setIsOpen(false)}
+                    >
+                        {label}
                     </HashLink>
-                )}
+                ))}
             </div>
 
             <ThemeMode
@@ -76,16 +56,20 @@ function Nav({ lightTheme, setLightTheme }) {
                 setLightTheme={setLightTheme}
             />
             
-            <div
-            id="menu-icon"
-            onClick={() => setIsOpen(!isOpen)}
+            <button
+                type="button"
+                id="menu-icon"
+                onClick={() => setIsOpen(!isOpen)}
+                aria-expanded={isOpen}
+                aria-controls="navlink-box"
+                aria-label={isOpen ? "Close navigation" : "Open navigation"}
             >
                 { isOpen ? 
                     <Icons.X className="inner-icon"/> 
                     : <Icons.TextAlignJustify className="inner-icon" /> 
                 }
 
-            </div>
+            </button>
 
         </nav>
     )
