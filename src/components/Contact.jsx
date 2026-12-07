@@ -34,15 +34,13 @@ function Contact() {
                 setStatus({ type: "success", message: "Message sent successfully." });
                 e.target.reset();
             } else {
-                setStatus({ type: "error", message: data?.error || "The message could not be sent. Please try again or email me directly." });
+                setStatus({ type: "error", message: data?.error || "The message could not be sent. Please try again or email directly." });
             }
         } catch (err) {
-            console.error("❌ Email error:", err.message);
-            setStatus({ type: "error", message: "An unexpected error occurred. Please try again or email me directly." });
+            setStatus({ type: "error", message: "An unexpected error occurred. Please try again or email directly." });
         } finally {
             setIsSubmitting(false);
         }
-
     }
 
 
