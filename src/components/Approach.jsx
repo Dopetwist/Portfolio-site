@@ -1,10 +1,10 @@
 function Approach() {
     const principles = [
-        ["Understand the problem", "Start with the user workflow and the information the application needs."],
-        ["Keep code organized", "Use clear components, routes, and data structures so changes remain manageable."],
-        ["Design for use", "Build responsive layouts, keyboard-friendly interactions, and readable states."],
-        ["Build reliable data flows", "Use structured APIs and database queries for application data."],
-        ["Test and debug", "Check the implementation, trace failures, and improve edge cases before deployment."],
+        ["Understand the problem", "Translate user requirements into application workflows."],
+        ["Architect the solution", "Plan the application structure, data flow, and component hierarchy."],
+        ["Build", "Implement responsive interfaces and reliable backend functionality."],
+        ["Test and debug", "Validate functionality, troubleshoot issues, and improve quality."],
+        ["Deploy and maintain", "Ensure smooth deployment, monitor performance, and address user feedback."],
         ["Learn continuously", "Use project work and feedback to improve both technical and communication skills."]
     ];
 
@@ -12,7 +12,7 @@ function Approach() {
         <section id="approach" className="section-shell approach-section">
             <div className="section-heading">
                 <p className="section-label">Engineering approach</p>
-                <h2>How I approach development</h2>
+                <h2>How I approach Software Development</h2>
             </div>
             <div className="principles-grid">
                 {principles.map(([title, description], index) => (
