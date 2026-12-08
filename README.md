@@ -1,15 +1,16 @@
-## Personal Portfolio 👨🏻‍💼
+## Personal Portfolio 👨🏻‍💼💜
 
-Built a clean and user-friendly portfolio website that showcases personal projects, skills, resume and other professional components.
+A clean and user-friendly portfolio website that positions me as a full stack developer and showcases built projects, skills, experience and other relevant components.
 
 ## 📍 Key Highlights:
 
-✅ Smooth animations and micro-interactions  
 ✅ Dark/Light theme toggle  
-✅ Typed JavaScript integration  
+✅ Fully responsive and user-friendly  
+✅ Well structured and positioned  
+✅ State management and error handling  
 ✅ Dynamic Back-to-Top button  
+✅ Smooth animations and micro-interactions  
 ✅ Hover effects that feel alive  
-✅ Fully responsive and user-friendly
 
 ## 💻 Tech stack:
 
