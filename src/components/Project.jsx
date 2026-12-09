@@ -1,12 +1,23 @@
-import { useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import Card from "./Card";
 import ProjectModal from "./ProjectModal";
 import { projects } from "../index";
 
 function Project() {
     const [selectedProject, setSelectedProject] = useState(null);
-    const featuredProjects = projects.filter((project) => project.featured);
+    const openerRef = useRef(null);
+    const featuredOrder = ["TenTraq", "BookHive", "Kraft Konceptz LTD", "MyLux Gold Collection"];
+    const featuredProjects = featuredOrder
+        .map((title) => projects.find((project) => project.featured && project.title === title))
+        .filter(Boolean);
     const secondaryProjects = projects.filter((project) => !project.featured);
+    const openProject = useCallback((project, trigger) => {
+        openerRef.current = trigger;
+        setSelectedProject(project);
+    }, []);
+    const closeProject = useCallback(() => {
+        setSelectedProject(null);
+    }, []);
 
     return (
         <section id="project" className="section-shell">
@@ -17,7 +28,7 @@ function Project() {
             </div>
             <div className="featured-project-grid">
                 {featuredProjects.map((project) => (
-                    <Card key={project.id} project={project} onOpen={setSelectedProject} />
+                    <Card key={project.id} project={project} onOpen={openProject} />
                 ))}
             </div>
 
@@ -25,7 +36,7 @@ function Project() {
                 <h3>Other projects</h3>
                 <div className="secondary-project-grid">
                     {secondaryProjects.map((project) => (
-                        <Card key={project.id} project={project} onOpen={setSelectedProject} />
+                        <Card key={project.id} project={project} onOpen={openProject} />
                     ))}
                 </div>
             </div>
@@ -33,7 +44,13 @@ function Project() {
             <a href="https://github.com/Dopetwist" target="_blank" rel="noopener noreferrer" className="text-link">
                 View more on GitHub
             </a>
-            {selectedProject && <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />}
+            {selectedProject && (
+                <ProjectModal
+                    project={selectedProject}
+                    onClose={closeProject}
+                    openerRef={openerRef}
+                />
+            )}
         </section>
     )
 }

@@ -7,7 +7,7 @@ const projects = [
         description: "A landlord-focused property management application that brings property records, tenant information, tenancy documents, and rent tracking into one organized dashboard.",
         img: "/images/projects/tentraq.png",
         github: "https://github.com/Dopetwist/TenTraq.git",
-        tech: ["React.js", "Node.js", "JavaScript", "Cloudinary", "Express.js", "PostgreSQL"],
+        tech: ["React.js", "JavaScript", "Node.js", "Express.js", "PostgreSQL", "REST APIs", "Cloudinary", "Git", "GitHub", "Vercel", "Render"],
         live: "https://tentraq.top",
         featured: true,
         caseStudy: {
@@ -17,7 +17,7 @@ const projects = [
             role: "I designed and developed the application across the frontend and backend, working on the React interface, Express REST APIs, PostgreSQL data model, authentication workflows, document management, and deployment configuration.",
             solution: "TenTraq uses React.js for its frontend and Node.js with Express.js for its backend. PostgreSQL stores related property, tenant, and payment records, while authenticated API endpoints manage access to application data. Cloudinary provides cloud-based document storage, and the application includes email communication functionality for sending messages to individual tenants or selected groups.",
             features: ["User authentication and landlord-scoped data access.", "Property creation and management.", "Tenant profiles and tenancy information.", "Document uploads and management.", "Rent payment tracking and payment history.", "Paid, unpaid, and overdue payment visibility.", "Tenant email communication.", "Responsive dashboard interface."],
-            stack: ["React.js", "JavaScript", "Node.js", "Express.js", "PostgreSQL", "REST APIs", "Supabase", "Cloudinary", "Git", "GitHub", "Vercel", "Render"],
+            stack: ["React.js", "JavaScript", "Node.js", "Express.js", "PostgreSQL", "REST APIs", "Cloudinary", "Git", "GitHub", "Vercel", "Render"],
             decisions: "I separated frontend presentation from backend data operations through REST APIs. PostgreSQL provides relational storage for connected property, tenant, and payment records. Authenticated backend operations enforce access restrictions, while Cloudinary handles document storage independently of the application database.",
             challenges: "One important challenge was maintaining appropriate relationships between properties, tenants, documents, and payments while ensuring users could only access records belonging to their authorized accounts. I addressed this through relational database operations, server-side access checks, and structured API workflows. Document handling and payment history also required careful coordination between stored records and the information presented in the dashboard.",
             outcome: "TenTraq brings essential rental management workflows into a centralized application and demonstrates my experience building a multi-feature full-stack system."
@@ -30,7 +30,7 @@ const projects = [
         description: "A corporate website for a fabrication and creative production business, showcasing its services, completed projects, and product offerings while providing convenient enquiry and quote-request experiences.",
         img: "/images/projects/kraft-konceptz.png",
         github: "https://github.com/Dopetwist/KKZ-site.git",
-        tech: ["React.js", "Node.js", "Express.js", "JavaScript"],
+        tech: ["React.js", "Express.js", "JavaScript", "CSS", "Node.js", "Context API", "Vite"],
         live: "https://kkz-company.vercel.app",
         featured: true,
         caseStudy: {
@@ -53,7 +53,7 @@ const projects = [
         description: "A full-stack reading and note-taking application that helps users organize books, write summaries, save personal notes, manage ratings, and maintain their reading profiles.",
         img: "/images/projects/bookhive.png",
         github: "https://github.com/Dopetwist/BookHive.git",
-        tech: ["Node.js", "Express.js", "PostgreSQL", "EJS", "JavaScript"],
+        tech: ["Node.js", "Express.js", "PostgreSQL", "Cloudinary", "EJS", "JavaScript", "Passport.js", "bcrypt", "Open Library API"],
         live: null,
         featured: true,
         caseStudy: {
@@ -76,7 +76,7 @@ const projects = [
         description: "A jewelry shopping experience designed around product discovery, collection browsing, filtering, product details, and interactive shopping cart functionality.",
         img: "/images/projects/mylux.png",
         github: "https://github.com/Dopetwist/MGC.git",
-        tech: ["React", "JavaScript", "Vite"],
+        tech: ["React.js", "JavaScript", "CSS", "Local Storage", "Vite"],
         live: "https://mylux-gold-collection.vercel.app",
         featured: true,
         caseStudy: {
@@ -99,9 +99,9 @@ const projects = [
         description: "A responsive beauty studio website featuring service discovery, product browsing, and a guided multi-step appointment booking experience.",
         img: "/images/projects/vip.png",
         github: "https://github.com/Dopetwist/VIP.git",
-        tech: ["React.js", "Context API", "JavaScript", "Vite"],
+        tech: ["React.js", "Vite", "Context API", "JavaScript", "CSS", "Local Storage"],
         live: "https://vip-beauty-studio.vercel.app",
-        featured: true,
+        featured: false,
         caseStudy: {
             overview: "VIP Beauty Studio is a responsive booking website for presenting beauty services and guiding customers through appointment selection.",
             problem: "Customers needed a simple way to browse services and provide appointment preferences without a complicated booking process.",
@@ -109,7 +109,7 @@ const projects = [
             role: "I built the React interface and appointment flow, including service selection, date and time controls, customer fields, and confirmation presentation.",
             solution: "The interface uses a multi-step React workflow so customers can select a service, choose appointment preferences, enter their details, and review the resulting booking confirmation.",
             features: ["Beauty service browsing", "Multi-step appointment selection", "Date and time controls", "Customer information collection", "Booking confirmation", "Hair product cart interactions"],
-            stack: ["React.js", "Vite", "Context API", "JavaScript", "CSS"],
+            stack: ["React.js", "Vite", "Context API", "JavaScript", "CSS", "Local Storage"],
             decisions: "I broke the booking process into clear steps to reduce cognitive load. Context state keeps shared client information available between booking views.",
             challenges: "The booking interface needed to remain clear across narrow screens. The implementation uses stacked controls and step-focused layouts rather than showing the entire process at once.",
             outcome: "The project demonstrates a complete frontend booking journey. It does not claim server-side appointment confirmation or payment processing beyond the implemented experience."
@@ -122,7 +122,7 @@ const projects = [
         description: "An API-powered recipe discovery application that allows users to explore international dishes, search for meals, and access preparation information through a responsive server-rendered interface.",
         img: "/images/projects/recipe.png",
         github: "https://github.com/Dopetwist/Foreign-recipes-project.git",
-        tech: ["Express.js", "EJS", "REST API", "Node.js", "JavaScript"],
+        tech: ["Node.js", "Express.js", "EJS", "JavaScript", "REST API", "HTML", "CSS"],
         live: "https://foreign-recipes.onrender.com",
         featured: false,
         caseStudy: {
@@ -145,7 +145,7 @@ const projects = [
         description: "A lightweight QR code generator that converts URLs and phone numbers into scannable codes through a simple, responsive browser-based interface.",
         img: "/images/projects/kwikscan.png",
         github: "https://github.com/Dopetwist/KwikScan.git",
-        tech: ["React.js", "JavaScript", "Vite", "CSS"],
+        tech: ["React.js", "Vite", "JavaScript", "HTML", "CSS"],
         live: "https://kwik-scan.vercel.app",
         featured: false,
         caseStudy: {

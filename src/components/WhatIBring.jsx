@@ -3,17 +3,17 @@ function WhatIBring() {
         {
             id: 1,
             title: "Full-stack implementation",
-            description: "Working across frontend interfaces, backend APIs, and database integration."
+            description: "I work across React interfaces, Express APIs, and PostgreSQL databases to build connected application features from the frontend to the backend."
         },
         {
             id: 2,
             title: "Practical problem-solving",
-            description: "Breaking down application requirements and debugging issues across different layers."
+            description: "I break application requirements into manageable tasks, investigate bugs across different layers, and implement solutions that address the underlying issue."
         },
         {
             id: 3,
-            title: "Continuous improvement",
-            description: "Learning through hands-on development, feedback, and technical exploration."
+            title: "Collaborative growth",
+            description: "I use documentation, feedback, version control, and AI-assisted development tools to improve implementation quality and work effectively within evolving development workflows."
         },
     ]
 

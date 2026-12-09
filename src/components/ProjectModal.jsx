@@ -25,6 +25,8 @@ function ProjectModal({ project, onClose }) {
     if (!project) return null;
 
     const { caseStudy } = project;
+    const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+    const titleId = `case-study-title-${project.id}`;
     const sections = [
         ["Project Overview", caseStudy.overview],
         ["The Problem", caseStudy.problem],
@@ -42,11 +44,11 @@ function ProjectModal({ project, onClose }) {
         <div className="modal-backdrop" role="presentation" onMouseDown={(event) => {
             if (event.target === event.currentTarget) onClose();
         }}>
-            <div className="project-modal" role="dialog" aria-modal="true" aria-labelledby="case-study-title">
+            <div className="project-modal" role="dialog" aria-modal="true" aria-labelledby={titleId}>
                 <div className="modal-header">
                     <div>
                         <p className="modal-kicker">Case study</p>
-                        <h2 id="case-study-title">{project.title}</h2>
+                        <h2 id={titleId}>{project.title}</h2>
                         {project.subtitle && <p className="modal-subtitle">{project.subtitle}</p>}
                     </div>
                     <button ref={closeRef} type="button" className="modal-close" onClick={onClose} aria-label={`Close ${project.title} case study`}>
@@ -61,19 +63,22 @@ function ProjectModal({ project, onClose }) {
                         </figure>
                     </div>
 
-                    {sections.map(([title, content]) => (
-                        <section className="case-study-section" key={title} aria-labelledby={title}>
-                            <h3 id={title}>{title}</h3>
+                    {sections.map(([title, content]) => {
+                        const headingId = `case-study-${project.id}-${slugify(title)}`;
+                        return (
+                        <section className="case-study-section" key={title} aria-labelledby={headingId}>
+                            <h3 id={headingId}>{title}</h3>
                             {Array.isArray(content) ? (
                                 <ul>{content.map((item) => <li key={item}>{item}</li>)}</ul>
                             ) : (
                                 <p>{content}</p>
                             )}
                         </section>
-                    ))}
+                        );
+                    })}
 
-                    <section className="case-study-section case-study-links" aria-labelledby="case-study-links">
-                        <h3 id="case-study-links">Live Project and Source Code</h3>
+                    <section className="case-study-section case-study-links" aria-labelledby={`case-study-${project.id}-links`}>
+                        <h3 id={`case-study-${project.id}-links`}>Live Project and Source Code</h3>
                         <div className="modal-actions">
                             {project.live && (
                                 <a href={project.live} target="_blank" rel="noopener noreferrer" className="button button-primary">

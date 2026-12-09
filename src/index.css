@@ -7,7 +7,7 @@
   --border: #2c3542;
   --accent: #b92eff;
   --accent-strong: #8b00c7;
-  --accent-soft: rgba(98, 210, 162, 0.12);
+  --accent-soft: rgba(185, 46, 255, 0.12);
   --danger: #fc3535;
   --success: #18c75a;
   --shadow: 0 18px 50px rgba(0, 0, 0, 0.22);
@@ -23,7 +23,7 @@ html.light-mode {
   --border: #d8dee5;
   --accent: #5f008e;
   --accent-strong: #3f0059;
-  --accent-soft: rgba(24, 123, 85, 0.1);
+  --accent-soft: rgba(95, 0, 142, 0.08);
   --shadow: 0 18px 50px rgba(28, 39, 49, 0.1);
 }
 
@@ -43,6 +43,18 @@ body {
   line-height: 1.65;
   overflow-x: hidden;
 }
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -100px;
+  z-index: 500;
+  padding: .75rem 1rem;
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+}
+.skip-link:focus { top: 1rem; }
 button, input, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; text-decoration: none; }
@@ -359,6 +371,12 @@ p.exp-context { margin-top: 1rem; }
   background: var(--surface);
   color: var(--text);
   cursor: pointer;
+}
+.button:disabled,
+.mode-con:disabled,
+.slider-control:disabled {
+  opacity: .65;
+  cursor: not-allowed;
 }
 
 #footer { padding: 4rem 7% 2rem; border-top: 1px solid var(--border); }

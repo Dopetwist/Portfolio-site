@@ -15,7 +15,7 @@ function Card({ project, onOpen }) {
                     {project.tech.map((technology) => <li key={technology}>{technology}</li>)}
                 </ul>
                 <div className="project-card-actions">
-                    <button type="button" className="button button-primary" onClick={() => onOpen(project)}>
+                    <button type="button" className="button button-primary" onClick={(event) => onOpen(project, event.currentTarget)}>
                         View Case Study
                     </button>
                     {project.live && (

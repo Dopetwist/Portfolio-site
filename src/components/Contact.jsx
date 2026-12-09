@@ -36,7 +36,7 @@ function Contact() {
             } else {
                 setStatus({ type: "error", message: data?.error || "The message could not be sent. Please try again or email directly." });
             }
-        } catch (err) {
+        } catch {
             setStatus({ type: "error", message: "An unexpected error occurred. Please try again or email directly." });
         } finally {
             setIsSubmitting(false);
@@ -50,7 +50,7 @@ function Contact() {
                 <p className="section-label">Get in Touch</p>
                 <h2>Have a project or opportunity in mind?</h2>
                 <p> Whether you're looking for a developer to contribute to your team, need a web application built, or simply want to discuss an idea, I'd be glad to hear from you.
-                  <br />  I'm open to relevant junior software development opportunities, remote collaborations, and freelance projects.
+                    I'm open to relevant junior software development opportunities, remote collaborations, and freelance projects.
                 </p>
             </div>
 

@@ -15,7 +15,7 @@ function Home() {
                 </div>
             </div>
             <div className="hero-profile" aria-label="Jonathan Afugwobi">
-                <img src="/images/Profile-pic.JPG" alt="Jonathan Afugwobi" />
+                <img src="/images/Profile-pic.JPG" alt="Jonathan Afugwobi" width="620" height="860" fetchPriority="high" />
                 <div className="hero-profile-note">
                     <span>Frontend and backend</span>
                     <strong>React, Node.js, PostgreSQL</strong>

@@ -6,7 +6,7 @@
   overflow: hidden;
 }
 .slider-title {
-  margin: 0 0 1.5rem;
+  margin: 0;
   color: var(--muted);
   font-size: .78rem;
   font-weight: 800;
@@ -14,6 +14,26 @@
   text-transform: uppercase;
   letter-spacing: .14em;
 }
+.slider-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  margin-bottom: 1.5rem;
+}
+.slider-control {
+  min-height: 36px;
+  padding: .35rem .7rem;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.slider-control:hover { border-color: var(--accent); }
+.slide-track.is-paused { animation-play-state: paused; }
 .slider { width: 100%; overflow: hidden; }
 .slide-track {
   width: max-content;

@@ -1,11 +1,11 @@
 function Approach() {
     const principles = [
-        ["Understand the problem", "Translate user requirements into application workflows."],
-        ["Architect the solution", "Plan the application structure, data flow, and component hierarchy."],
-        ["Build", "Implement responsive interfaces and reliable backend functionality."],
-        ["Test and debug", "Validate functionality, troubleshoot issues, and improve quality."],
-        ["Deploy and maintain", "Ensure smooth deployment, monitor performance, and address user feedback."],
-        ["Learn continuously", "Use project work and feedback to improve both technical and communication skills."]
+        ["Understand the problem", "Translate requirements into clear application workflows and identify the needs the software must address."],
+        ["Architect the solution", "Plan component structures, application responsibilities, API interactions, and database relationships before implementation."],
+        ["Build with purpose", "Develop responsive interfaces, reusable components, and backend functionality that work together."],
+        ["Test and debug", "Investigate errors, validate application behaviour, and improve reliability across frontend, backend, and database layers."],
+        ["Deploy and maintain", "Configure deployments, manage environment variables, monitor application behaviour, and address issues as they arise."],
+        ["Learn continuously", "Use documentation, technical exploration, feedback, and hands-on projects to improve engineering skills."]
     ];
 
     return (
