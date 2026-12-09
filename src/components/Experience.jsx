@@ -16,7 +16,7 @@ function Experience() {
                         <p className="exp-context">Completed my National Youth Service Corps placement within the Procurement Unit at Society for Family Health Nigeria, Abuja, gaining experience in organizational workflows, documentation, vendor management, coordination, and professional communication.</p>
                     </article>
                     <article className="timeline-item">
-                        <p className="timeline-meta">Independent development</p>
+                        <p className="timeline-meta">January 2024 - present</p>
                         <h4>Frontend and Full-Stack Projects</h4>
                         <p>Building and maintaining full-stack and frontend applications through independent project work, covering React interfaces, REST API development, PostgreSQL integration, authentication, debugging, and application deployment.</p>
                     </article>

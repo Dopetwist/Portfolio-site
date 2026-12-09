@@ -43,13 +43,14 @@ function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to main content</a>
       <BackToTop />
       <Header 
         lightTheme={lightTheme} 
         setLightTheme={setLightTheme} 
       />
 
-      <main className="main-content">
+      <main id="main-content" className="main-content">
         <Home />
         <Slider />
         <About />
